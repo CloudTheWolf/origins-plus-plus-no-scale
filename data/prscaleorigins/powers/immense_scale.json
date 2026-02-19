@@ -1,0 +1,26 @@
+{
+  "name": "Height",
+  "description": "You wont fit in a barn.",
+  "type": "origins:action_on_callback",
+
+  "entity_action_added": {
+    "type": "origins:and",
+    "actions": [
+      { "type": "origins:execute_command", "command": "scale multiply pehkui:eye_height 2.0125", "permission_level": 4 },
+      { "type": "origins:execute_command", "command": "scale multiply pehkui:third_person 1.84", "permission_level": 4 },
+      { "type": "origins:execute_command", "command": "scale multiply pehkui:model_height 2.3", "permission_level": 4 },
+      { "type": "origins:execute_command", "command": "scale multiply pehkui:model_width 2.185", "permission_level": 4 },
+      { "type": "origins:execute_command", "command": "scale multiply pehkui:hitbox_height 2.185", "permission_level": 4 },
+      { "type": "origins:execute_command", "command": "scale multiply pehkui:hitbox_width 1.4375", "permission_level": 4 },
+      { "type": "origins:execute_command", "command": "scale multiply pehkui:projectiles 1.725", "permission_level": 4 }
+    ]
+  },
+
+  "entity_action_removed": {
+    "type": "origins:execute_command",
+    "command": "scale reset",
+    "permission_level": 4
+  },
+
+  "hidden": false
+}

@@ -1,0 +1,14 @@
+{
+	"type":"origins:multiple",
+	"hidden":true,
+	"health":{
+		"type":"origins:attribute",
+		"hidden":true,
+		"modifier":{
+			"attribute":"minecraft:generic.max_health",
+			"value":-10,
+			"operation":"addition"
+		},
+		"update_health":true
+	}
+}

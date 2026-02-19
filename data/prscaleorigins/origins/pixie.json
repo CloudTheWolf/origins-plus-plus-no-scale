@@ -1,0 +1,15 @@
+{
+	"name": "Pixie",
+	"description": "§oSo Smol!§r",
+    "powers": [
+		"prscaleorigins:pixie_scale",
+		"prscaleorigins:pixie_balance"
+    ],
+    "icon": {
+        "item": "minecraft:pumpkin_seeds"
+    },
+    "order": 1,
+    "impact": 1,
+    "loading_priority": 100,
+    "unchoosable": false
+}

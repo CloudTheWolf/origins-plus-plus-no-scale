@@ -1,0 +1,24 @@
+{
+	"type":"origins:multiple"
+	"attribute_modifiers":{
+		"type":"origins:attribute",
+		"modifiers":[
+			{
+				"attribute":"minecraft:generic.max_health",
+				"operation":"addition",
+				"value":-10
+			},
+			{
+				"attribute":"minecraft:generic.attack_speed",
+				"operation":"addition",
+				"value":0.5
+			},
+			{
+				"attribute":"minecraft:generic.movement_speed",
+				"operation":"addition",
+				"value":-0.015
+			}
+		],
+		"update_health":true
+	}
+}

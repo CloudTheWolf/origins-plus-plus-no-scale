@@ -1,0 +1,15 @@
+{
+	"name": "Immense",
+	"description": "§oSo Big!§r",
+    "powers": [
+		"prscaleorigins:immense_scale",
+		"prscaleorigins:immense_balance"
+    ],
+    "icon": {
+        "item": "minecraft:carved_pumpkin"
+    },
+    "order": 9,
+    "impact": 1,
+    "loading_priority": 100,
+    "unchoosable": false
+}

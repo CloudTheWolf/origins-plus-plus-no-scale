@@ -1,0 +1,8 @@
+
+modLoader = 'lowcodefml'
+loaderVersion = '[40,)'
+license = 'GPL-3.0-or-later'
+showAsResourcePack = false
+mods = [
+	{ modId = 'origins_plus_plus_no_scale', version = '1', displayName = 'Origins++: No Scale Compat', description = 'A datapack for Origins. Adds Compatability Between Origins++ and Mods such as Origins: Player Scale', logoFile = 'icon.png', updateJSONURL = 'https://modrinth.com/project/origins-++-no-scale', credits = 'CloudTheWolf', authors = 'CloudTheWolf', displayURL = 'https://modrinth.com/project/origins-++-no-scale' },
+]
